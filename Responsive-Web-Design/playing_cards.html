@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Playing Cards</title>
+  </head>
+
+  <style>
+    * {
+      font-size: 40px;
+    }
+
+    #playing-cards {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    /* Cards */
+
+    .card {
+      display: flex;
+      justify-content: space-between;
+      height: 306px;
+      border: solid black 1px;
+      padding: 0.3em 0.3em;
+      border-radius: 0.3em;
+      width: 206px;
+      gap: 0.2em;
+      box-shadow: 5px 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      align-self: flex-start;
+    }
+
+    .middle {
+      display: flex;
+      flex-direction: column;
+      align-self: center;
+      flex: 1;
+      height: 100%;
+      justify-content: space-between;
+    }
+
+    .middle > :last-child {
+      transform: rotate(180deg);
+    }
+
+    .right {
+      align-self: flex-end;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transform: rotate(180deg);
+    }
+
+    .red-card {
+      color: red;
+    }
+
+    /* Symbols */
+
+    .four-top {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: auto;
+    }
+
+    .four-bottom {
+      display: flex;
+      justify-content: space-between;
+      margin-top: auto;
+    }
+
+    .middle-symbol {
+      font-size: 80px;
+    }
+
+    .symbol {
+      font-size: 30px;
+      margin-top: -13px;
+    }
+
+    .one-symbol {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex: 1;
+    }
+
+    .six-top,
+    .six-middle,
+    .six-bottom {
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+
+  <body>
+    <main id="playing-cards">
+      <div class="card">
+        <div class="left">
+          <span>4</span>
+          <span class="symbol">♠</span>
+        </div>
+        <div class="middle">
+          <div class="four-top">
+            <span class="middle-symbol">♠</span>
+            <span class="middle-symbol">♠</span>
+          </div>
+          <div class="four-bottom">
+            <span class="middle-symbol">♠</span>
+            <span class="middle-symbol">♠</span>
+          </div>
+        </div>
+        <div class="right">
+          <span>4</span>
+          <span class="symbol">♠</span>
+        </div>
+      </div>
+
+      <div class="card red-card">
+        <div class="left">
+          <span>A</span>
+          <span class="symbol">♥</span>
+        </div>
+        <div class="middle">
+          <div class="one-symbol">
+            <span class="middle-symbol">♥</span>
+          </div>
+        </div>
+        <div class="right">
+          <span>A</span>
+          <span class="symbol">♥</span>
+        </div>
+      </div>
+
+      <div class="card red-card">
+        <div class="left">
+          <span>6</span>
+          <span class="symbol">♦</span>
+        </div>
+        <div class="middle middle-six">
+          <div class="six-top">
+            <span class="middle-symbol">♠</span>
+            <span class="middle-symbol">♠</span>
+          </div>
+          <div class="six-middle">
+            <span class="middle-symbol">♠</span>
+            <span class="middle-symbol">♠</span>
+          </div>
+          <div class="six-bottom">
+            <span class="middle-symbol">♠</span>
+            <span class="middle-symbol">♠</span>
+          </div>
+        </div>
+        <div class="right">
+          <span>6</span>
+          <span class="symbol">♦</span>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
